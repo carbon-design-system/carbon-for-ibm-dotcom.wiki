@@ -1,5 +1,6 @@
 Welcome to the ibm-dotcom-library wiki!
 
+## Path to find guidelines and resources
 
 |Version|Info|Detail|
 |:--|:--|:--|
