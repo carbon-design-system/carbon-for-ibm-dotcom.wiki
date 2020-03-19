@@ -2,6 +2,7 @@ This is the roadmap for the IBM.com Library, based on our planned design and dev
 
 This roadmap is not a delivery commitment and is subject to change based on user needs and feedback.
 
-_Last updated 12/20/2019_
+_Last updated 03/19/2020_
 
-![Roadmap](https://user-images.githubusercontent.com/1641214/71265187-b66a6c00-2313-11ea-8ba9-68c9188717ae.png)
+![Slide2](https://user-images.githubusercontent.com/45213839/77102238-8308ad80-69e6-11ea-9105-e53ff1eeb2b5.jpeg)
+![Slide1](https://user-images.githubusercontent.com/45213839/77102236-82701700-69e6-11ea-816e-163cda69200e.jpeg)
