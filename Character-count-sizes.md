@@ -1,3 +1,5 @@
+### Character count sizes
+
 All patterns should use the following character count sizes when setting text content.
 
 | Name | Size (English) | Size (translated) |
@@ -11,6 +13,21 @@ All patterns should use the following character count sizes when setting text co
 |L|150|200|
 |XL|250|325|
 |XXL|350|450|
+
+### Translation conversion table
+
+The following table provides a good indication of the amount of additional space needed to contain a text passage after translation. The numbers represent statistical averages. In some situations they will be overly generous, while in others the translator will have difficulty fitting in all the translated words. Ideally the translator can use any amount of space, but use the following list as a rough guide to the space that should be left for MRI expansion:
+
+!Number of characters in text|Additional physical space required|
+|:--|:--|
+|Up to 10|100% to 200%|
+|11 to 20|80% to 100%|
+|21 to 30|60% to 80%|
+|31 to 50|40% to 60%|
+|51 to 70|31% to 40%|
+|Over 70|30%|
+
+Note:This is the official statementabout string length calculation for translations inrule "A3" in the IBM Globalization Design Guide (http://w3-03.ibm.com/globalization/page/4619#LinkTarget_5620). See this page for additional translation guidance.
 
 ### Example texts (Lorem ipsum)
 |Name | Example (En) | Example (Trans) |
