@@ -11,6 +11,7 @@ All patterns should use the following character count sizes when setting text co
 |S| 75|100|
 |M|120|150|
 |L|150|200|
+|LL|200|260|
 |XL|250|325|
 |XXL|350|450|
 
