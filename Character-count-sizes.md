@@ -4,7 +4,7 @@ All patterns should use the following character count sizes when setting text co
 
 | Name | Size (English) | Size (translated) |
 |:--|:--|:--|
-| Micro | | |
+| Micro | 20 | 32 |
 | Mini | 25 | 35|
 | XXS|40| 55|
 |XS| 65|85|
