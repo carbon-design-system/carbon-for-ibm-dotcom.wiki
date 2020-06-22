@@ -31,4 +31,4 @@ _Last updated 06/22/2020_
 * Patterns to build the Product page template
 
 
-![Slide2](https://user-images.githubusercontent.com/23237857/80425130-0bfde900-88b1-11ea-9d62-6c74a3478545.png)
+![Slide2](https://user-images.githubusercontent.com/23237857/85339658-9bd7a200-b4b2-11ea-9eaf-ec4d26615f11.png)
