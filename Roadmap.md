@@ -2,7 +2,7 @@ This is the roadmap for the IBM.com Library, based on our planned design and dev
 
 This roadmap is not a delivery commitment and is subject to change based on changing business needs and/or user testing/feedback.
 
-_Last updated 06/22/2020_
+_Last updated 07/29/2020_
 
 **High level overview of features in each quarter of the year**
 
@@ -31,4 +31,4 @@ _Last updated 06/22/2020_
 * Patterns to build the Product page template
 
 
-![Slide2](https://user-images.githubusercontent.com/23237857/85339658-9bd7a200-b4b2-11ea-9eaf-ec4d26615f11.png)
+![Slide2](https://user-images.githubusercontent.com/23237857/88848826-fc938200-d1b6-11ea-951c-6132b0bc3631.png)
