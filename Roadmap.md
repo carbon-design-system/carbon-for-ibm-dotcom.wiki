@@ -35,4 +35,4 @@ _Last updated 10/07/2020_
 * Provide additional components in Web Components format for ease of consumption by modern web browsers
 
 
-![Slide2](https://user-images.githubusercontent.com/23237857/88848826-fc938200-d1b6-11ea-951c-6132b0bc3631.png)
+![Slide2](https://user-images.githubusercontent.com/23237857/95335043-e3751480-087c-11eb-9b6e-ecaa67081a5d.png)
