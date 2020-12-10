@@ -1,1 +1,1 @@
-Welcome to the ibm-dotcom-library wiki!
+Welcome to the carbon-for-ibm-dotcom wiki!
