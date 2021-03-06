@@ -11,9 +11,9 @@ Components always have a default variant. Other variations of a component maybe 
 
 **Example**
 
-Feature card block
+Feature card block   
 |-- Medium   
-|-- Large
+|-- Large   
 
 Never expose unnecessary props as knobs unless proposed in design spec. Example of acceptable props for demoing as knobs are: 
 - In Card group, `Number of cards`
