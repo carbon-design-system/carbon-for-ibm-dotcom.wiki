@@ -11,14 +11,19 @@ Components always have a default variant. Other variations of a component maybe 
 
 **Example**
 
-Feature card block   
-|-- Medium   
-|-- Large   
+> Feature card block   
+>> Medium   
+>> Large   
 
-Never expose unnecessary props as knobs unless proposed in design spec. Example of acceptable props for demoing as knobs are: 
+Never expose unnecessary props as knobs unless proposed in design spec. Examples of acceptable props for demoing as knobs are: 
 - In Card group, `Number of cards`
 - In CTA, `CTA type (cta-type)`
 - In Lightbox Media Viewer, `Open (open)`
+
+Examples of unacceptable props for demoing, but should be kept in documentation:
+- In Lightbox Media Viewer, `Disable user-initiated close action (Call event.preventDefault() in dds-expressive-modal-beingclosed event)
+`
+- In Carousel, `Number of cards per page (--dds--carousel-page-size CSS custom property)`
 
 ## 2. Sequence 
 
