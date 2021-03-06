@@ -39,3 +39,7 @@ UI components should be rendered **16px from top and 16px from left of viewport 
 Layout components should be rendered **on the IBM 2x grid**, correctly to design intent. 
 
 ![viewport-layout-component.png](https://images.zenhubusercontent.com/5be09c3a6102900c6d16d991/b57d9020-c8dc-4f08-bebc-5b3cf56a0d79)
+
+## 4. Realistic content
+
+Always use realistic content in the stories demoing the component. Avoid "lorem ipusm" or "link text" that should never appear on IBM.com production website.  
