@@ -1,6 +1,6 @@
 ## 1. Stories and sub-stories
 
-Components are building blocks of a page, with a wide range of complexity. They should be demoed as stories at root level.
+Components are building blocks of a page. Regardless of the degree of complexity, they should be demoed as stories at root level.
 
 Components always have a default variant. Other variations of a component maybe arise based on differences in the following properties. Variants are shown as second level stories nested inside a component. 
 
