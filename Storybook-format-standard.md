@@ -1,4 +1,4 @@
-## 1. Stories and sub-stories
+## 1. Stories, sub-stories, & knobs
 
 Components are building blocks of a page. Regardless of the degree of complexity, they should be demoed as stories at root level.
 
@@ -14,6 +14,11 @@ Components always have a default variant. Other variations of a component maybe 
 > Feature card block
 > > Medium   
 > > Large
+
+Never expose unnecessary props as knobs unless proposed in design spec. Example of acceptable props for demoing as knobs are: 
+- In Card group, `Number of cards`
+- In CTA, `CTA type (cta-type)`
+- In Lightbox Media Viewer, `Open (open)`
 
 ## 2. Sequence 
 
