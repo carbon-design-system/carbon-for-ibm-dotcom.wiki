@@ -42,4 +42,6 @@ Layout components should be rendered **on the IBM 2x grid**, correctly to design
 
 ## 4. Realistic content
 
-Always use realistic content in the stories demoing the component. Avoid "lorem ipusm" or "link text" that should never appear on IBM.com production website.  
+- Always use realistic content in the stories demoing the component. Avoid "lorem ipusm" or "link text" that should never appear on IBM.com production website.  
+- When repeated components are demoed, eg. in Card group, content in each component should not repeat.
+- Use good, polished placeholder images that aligns to 
