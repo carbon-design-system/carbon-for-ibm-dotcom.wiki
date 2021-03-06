@@ -11,9 +11,9 @@ Components always have a default variant. Other variations of a component maybe 
 
 **Example**
 
-> Feature card block
-> > Medium   
-> > Large
+Feature card block
+|-- Medium   
+|-- Large
 
 Never expose unnecessary props as knobs unless proposed in design spec. Example of acceptable props for demoing as knobs are: 
 - In Card group, `Number of cards`
@@ -35,7 +35,7 @@ Variants (sub stories) should be **ordered by complexity**, with the simplest st
 >> Card   
 >> Feature   
 
-## 3. Render viewport
+## 3. Rendering in viewport
 
 UI components should be rendered **16px from top and 16px from left of viewport top left** corner. 
 
