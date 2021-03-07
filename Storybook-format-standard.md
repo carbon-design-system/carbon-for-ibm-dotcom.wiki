@@ -9,7 +9,7 @@ Components always have a default variant. Other variations of a component maybe 
 - image or no image
 - child component
 
-Both components and variants names should be in sentence case.
+Both components and variants names should be in **sentence case**.
 
 **Example**
 
