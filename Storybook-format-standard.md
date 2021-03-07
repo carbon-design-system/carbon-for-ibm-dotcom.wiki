@@ -9,6 +9,8 @@ Components always have a default variant. Other variations of a component maybe 
 - image or no image
 - child component
 
+Both components and variants names should be in sentence case.
+
 **Example**
 
 > Feature card block   
@@ -33,7 +35,6 @@ Variants (sub stories) should be **ordered by complexity**, with the simplest st
 
 **Example**
 
-
 > CTA
 >> Text   
 >> Button   
@@ -55,3 +56,4 @@ Layout components should be rendered **on the IBM 2x grid**, correctly to design
 - Always use realistic content in the stories demoing the component. Avoid "lorem ipusm" or "link text" that should never appear on IBM.com production website.  
 - When repeated components are demoed, eg. in Card group, content in each component should not repeat.
 - Use good, polished placeholder images that aligns to [IBM Design Language photography](https://www.ibm.com/design/language/photography/overview) or [illustration](https://www.ibm.com/design/language/illustration/overview/) standard.
+
