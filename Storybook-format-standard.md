@@ -10,6 +10,11 @@ Components always have a default variant. Other variations of a component maybe 
 - child component
 
 
+| Name | Storybook representation | Definition |
+|---|---|---|
+| Components | Story | Building blocks of a page, with varying degree of complexity |
+| Sub-stories | Sub-story | (TBD) |
+| Modifiers | Knobs | (TBD) |
 
 Both components and variants names should be in **sentence case**.
 
