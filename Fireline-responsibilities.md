@@ -1,6 +1,4 @@
-# Fire line
-
-AKA support 
+Aka support 
 Don't take up regular sprint load
 https://ibm.ent.box.com/notes/529594537702
 
