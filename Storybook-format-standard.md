@@ -33,7 +33,7 @@ Examples of unacceptable props for demoing, but should be kept in documentation:
 `
 - In Carousel, `Number of cards per page (--dds--carousel-page-size CSS custom property)`
 
-## Do not use sub-tabs under knobs
+### Do not use sub-tabs under knobs
 
 
 ## 2. Sequence 
