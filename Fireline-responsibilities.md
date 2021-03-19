@@ -1,5 +1,4 @@
-Aka support 
-Don't take up regular sprint load
+Aka **support duty**. Team members on fireline do not take up regular sprint load
 https://ibm.ent.box.com/notes/529594537702
 
 ## Slack #carbon-for-ibmcom
