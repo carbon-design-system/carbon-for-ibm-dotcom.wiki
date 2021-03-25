@@ -10,7 +10,7 @@ Aka **support duty**. Team members on fireline do not take up regular sprint loa
 
 Watching New issues lane
 
-- if urgent / critical (sev 1), bring to `#digital-design-squad` channel. It is the responsibility of the fireline support to make sure it gets attention, and is moved to Doing. 
+- if urgent / critical (sev 1), bring to `#digital-design-squad` channel. Make sure it gets attention, and is moved to Doing. 
 - answer questions 
 - ask follow up questions 
 - if not an issue with an easy answer, we move it to `To be triaged lane`, with our best guesses for labels (adopter support, bug, feature request, react, web components, package: styles)
