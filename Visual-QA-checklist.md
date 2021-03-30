@@ -20,4 +20,8 @@ Component visual QA should include the following aspects:
 - [ ] Minimal content
 - [ ] Maximum content
 
+### 4. Storybook
+- [ ] Names of component and variation demoed is spelled correctly
+- [ ] Knobs are as expected and functional
+- [ ] Default example demos usage intent 
 
