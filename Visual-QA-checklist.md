@@ -28,3 +28,9 @@ Component visual QA should be done to cover the following aspects:
 - [ ] Knobs are as expected and functional
 - [ ] Default example demos usage intent 
 
+### 5. Themeing 
+- [ ] White theme
+- [ ] Gray 10 theme
+- [ ] Gray 90 theme
+- [ ] Gray 100 theme
+
