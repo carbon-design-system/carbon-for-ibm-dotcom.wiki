@@ -19,6 +19,8 @@ Component visual QA should include the following aspects:
 ### 3. Content edge cases
 - [ ] Minimal content
 - [ ] Maximum content
+- [ ] Line wrap
+- [ ] With & without optional content
 
 ### 4. Storybook
 - [ ] On grid
