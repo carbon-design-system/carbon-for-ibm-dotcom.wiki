@@ -1,1 +1,0 @@
-This document has moved to [here](https://github.com/carbon-design-system/ibm-dotcom-library-website/wiki/Character-count-standards)
