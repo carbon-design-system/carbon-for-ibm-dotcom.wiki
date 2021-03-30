@@ -1,6 +1,6 @@
 Component visual QA should include the following aspects: 
 
-### 1. Check for **Grid usage** on all breakpoints 
+### 1. Check for grid usage on all breakpoints 
 
 - [ ] Beyond `max`
 - [ ] `max`
@@ -9,7 +9,7 @@ Component visual QA should include the following aspects:
 - [ ] `md`
 - [ ] `sm`
 
-### 2. Interactive states
+### 2. Interactive states using correct styling
 - [ ] Default
 - [ ] Hover
 - [ ] Active
