@@ -1,4 +1,4 @@
-Component visual QA should be done from the following angles: 
+Component visual QA should be done to cover the following aspects: 
 
 ### 1. Check for grid usage on all breakpoints 
 
