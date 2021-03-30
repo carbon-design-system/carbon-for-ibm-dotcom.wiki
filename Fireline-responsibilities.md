@@ -6,6 +6,10 @@ Aka **support duty**. Team members on fireline do not take up regular sprint loa
 - bring the question back to `#digital-design-squad` channel and get more on it
 - @metion specific team members to help with answer 
 
+On some common topics: 
+- We should try to link to the `expressive storybook` when possible for people asking for the ‘core’ components.
+- We do drive users to the Carbon documentation for the core components, letting them know the expressive theme increases the type, container and icon size of the component.
+
 ## GitHub 
 
 Watching New issues lane
