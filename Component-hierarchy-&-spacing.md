@@ -1,6 +1,6 @@
-### Content item
+### Content block 
 
-Headline type style: `expressive-heading-02` 
+Headline type style: `expressive-heading-05` 
 
 Spacing
 
@@ -20,9 +20,9 @@ Spacing
 | Padding top | `spacing-07` 32px | `spacing-07` 32px | `spacing-07` 32px | `spacing-07` 32px | `spacing-07` 32px |
 | Padding bottom | `spacing-09` 48px | `spacing-09` 48px | `spacing-09` 48px | `spacing-09` 48px | `spacing-07` 32px |
 
-### Content block 
+### Content section 
 
-Headline type style: `expressive-heading-05` 
+Headline type style: `expressive-heading-02` 
 
 Spacing
 
@@ -31,7 +31,7 @@ Spacing
 | Padding top | ? | ? | ? | ? | ? |
 | Padding bottom | ? | ? | ? | ? | ? |
 
-### Content section 
+### Content item
 
 Headline type style: `expressive-heading-02` 
 
