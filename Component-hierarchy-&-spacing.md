@@ -17,8 +17,8 @@ Spacing
 
 | Breakpoint | `max` | `xlg` | `lg` | `md` | `sm` | 
 | --- | --- | --- | --- | --- | --- |
-| Padding top | `layout-03` 32px | `layout-03` 32px | `layout-03` 32px | `layout-03` 32px | `layout-03` 32px |
-| Padding bottom | `layout-04` 48px | `layout-04` 48px | `layout-04` 48px | `layout-04` 48px | `layout-03` 32px |
+| Padding top | `spacing-07` 32px | `spacing-07` 32px | `spacing-07` 32px | `spacing-07` 32px | `spacing-07` 32px |
+| Padding bottom | `spacing-09` 48px | `spacing-09` 48px | `spacing-09` 48px | `spacing-09` 48px | `spacing-07` 32px |
 
 ### Content block 
 
@@ -33,7 +33,7 @@ Spacing
 
 ### Content section 
 
-Headline type style: `expressive-heading-01` 
+Headline type style: `expressive-heading-02` 
 
 Spacing
 
