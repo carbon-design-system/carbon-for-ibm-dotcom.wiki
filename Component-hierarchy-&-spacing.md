@@ -1,6 +1,8 @@
 ### Content item
 
-`expressive-heading-02` 
+Headline type style: `expressive-heading-02` 
+
+Spacing
 
 | Breakpoint | `max` | `xlg` | `lg` | `md` | `sm` | 
 | --- | --- | --- | --- | --- | --- |
@@ -9,7 +11,9 @@
 
 ### Content group 
 
-`expressive-heading-04` 
+Headline type style: `expressive-heading-04` 
+
+Spacing
 
 | Breakpoint | `max` | `xlg` | `lg` | `md` | `sm` | 
 | --- | --- | --- | --- | --- | --- |
@@ -18,7 +22,9 @@
 
 ### Content block 
 
-`expressive-heading-05` 
+Headline type style: `expressive-heading-05` 
+
+Spacing
 
 | Breakpoint | `max` | `xlg` | `lg` | `md` | `sm` | 
 | --- | --- | --- | --- | --- | --- |
@@ -27,7 +33,9 @@
 
 ### Content section 
 
-`expressive-heading-01` 
+Headline type style: `expressive-heading-01` 
+
+Spacing
 
 | Breakpoint | `max` | `xlg` | `lg` | `md` | `sm` | 
 | --- | --- | --- | --- | --- | --- |
