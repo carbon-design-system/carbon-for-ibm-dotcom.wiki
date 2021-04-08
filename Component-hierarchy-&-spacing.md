@@ -7,7 +7,7 @@ Spacing
 | Breakpoint | `max` | `xlg` | `lg` | `md` | `sm` | 
 | --- | --- | --- | --- | --- | --- |
 | Margin top | `spacing-10` 64px | `spacing-10` 64px | `spacing-10` 64px | `spacing-07` 32px | `spacing-07` 32px |
-| Margin bottom | `spacing-13` 160px | `spacing-13` 160px | `spacing-13` 160px | `spacing-0...` 96px | `spacing-10` 64px |
+| Margin bottom | `spacing-13` 160px | `spacing-13` 160px | `spacing-13` 160px | `spacing-12` 96px | `spacing-10` 64px |
 
 ### Content group 
 
