@@ -6,8 +6,8 @@ Spacing
 
 | Breakpoint | `max` | `xlg` | `lg` | `md` | `sm` | 
 | --- | --- | --- | --- | --- | --- |
-| Padding top | `spacing-10` 64px | `spacing-10` 64px | `spacing-10` 64px | `spacing-10` 64px (CB simple) / 32px (CB cards) | `spacing-07` 32px |
-| Padding bottom | `spacing-13` 160px | `spacing-13` 160px | `spacing-13` 160px | 64px(CB simple) / 96px(CB cards) | `spacing-10` 64px |
+| Padding top | `spacing-10` 64px | `spacing-10` 64px | `spacing-10` 64px | `spacing-07` 32px | `spacing-07` 32px |
+| Padding bottom | `spacing-13` 160px | `spacing-13` 160px | `spacing-13` 160px | `spacing-0...` 96px | `spacing-10` 64px |
 
 ### Content group 
 
