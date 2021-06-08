@@ -19,7 +19,7 @@ Review PR's changes against [Definition of done](https://github.com/carbon-desig
 
 ### 2. Review Percy results
 
-![GitHub checks](https://user-images.githubusercontent.com/15144993/121241518-89907880-c869-11eb-80ce-26627a933955.png)
+![GitHub checks](https://user-images.githubusercontent.com/15144993/121245819-76cc7280-c86e-11eb-9e8a-718ee8690dde.png)
 
 - [ ] Review Percy snapshots: there should be no unexpected diffs 
 
