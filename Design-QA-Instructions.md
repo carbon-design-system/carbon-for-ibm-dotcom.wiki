@@ -1,16 +1,22 @@
 ## Summary 
 
 - [ ] 1. Review PR's changes against [Definition of done](https://github.com/carbon-design-system/carbon-for-ibm-dotcom/wiki/Definition-of-done-(Visual-QA-checklist)) in Storybook preview links
-- [ ] 2. Review Percy results
-- [ ] 3. Comment on PR to request for changes 
-- [ ] 4. Repeat above until no changes are needed
-- [ ] 5. Approve PR & approve Percy checks
-- [ ] 6. Remove `Needs design review` label. 
+- [ ] 2. Review Percy results, see how below
+- [ ] 3. Once starting review, please assign yourself in the PR. This way we avoid duplicating efforts.
+- [ ] 3. Comment on PR with any requests for changes. Repeat above until no changes are needed
+- [ ] 5. Approve both PR & Percy checks
+- [ ] 6. Remove `Needs design review` label
  
 
 ### 1. Review Storybook preview links
 
-Review PR's changes against [Definition of done](https://github.com/carbon-design-system/carbon-for-ibm-dotcom/wiki/Definition-of-done-(Visual-QA-checklist)) in Storybook preview links. Keep in mind there might be multiple storybooks to review. In general, 
+[Definition of done](https://github.com/carbon-design-system/carbon-for-ibm-dotcom/wiki/Definition-of-done-(Visual-QA-checklist)) is what both designers and developers should reference when creating the PR reviewing. Sharing the same standard will reduce the amount of time spent on QA. If you notice any gaps in the current DOD, please reach out!
+
+DDS storybook's preview links are automatically generated once the PR is submitted. Look for the preview links in `ibmdotcom-bot` comments:
+
+
+
+Keep in mind there might be multiple storybooks to review. In general, 
 - a style package change affects both **Web components** and **React** storybooks.
 - a new component build in Web components should be reviewed in **React wrapper** storybook, and not React storybook.
 - an experimental component change will require the `Feature flag` label to generate the **Experimental** components storybook preview link.
