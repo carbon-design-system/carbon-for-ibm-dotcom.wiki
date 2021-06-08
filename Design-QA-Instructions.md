@@ -2,8 +2,8 @@
 
 - [ ] 1. Review PR's changes against [Definition of done](https://github.com/carbon-design-system/carbon-for-ibm-dotcom/wiki/Definition-of-done-(Visual-QA-checklist)) in Storybook preview links
 - [ ] 2. Review Percy results, see how below
-- [ ] 3. Once starting review, please assign yourself in the PR. This way we avoid duplicating efforts.
-- [ ] 3. Comment on PR with any requests for changes. Repeat above until no changes are needed
+- [ ] 3. Once starting review, please assign yourself in the PR. This way we avoid duplicating review efforts.
+- [ ] 4. Comment on PR with any requests for changes. Repeat above until no changes are needed
 - [ ] 5. Approve both PR & Percy checks
 - [ ] 6. Remove `Needs design review` label
  
