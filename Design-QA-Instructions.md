@@ -7,6 +7,7 @@
 - [ ] 5. Approve both PR & Percy checks
 - [ ] 6. Remove `Needs design review` label
  
+## Detailed instructions
 
 ### 1. Review Storybook preview links
 
@@ -25,13 +26,13 @@ Keep in mind there might be multiple storybooks to review. In general,
 
 ### 2. Review Percy results
 
+Review Percy snapshots: there should be no unexpected diffs. 
+
 ![GitHub checks](https://user-images.githubusercontent.com/15144993/121245819-76cc7280-c86e-11eb-9e8a-718ee8690dde.png)
 
-- [ ] Review Percy snapshots: there should be no unexpected diffs 
+
 
 ### 3. Comment to request changes
-
-- [ ] Comment to request changes
 
 Points to keep in mind: 
 - Be conscientious to the PR's specific goal. If you notice a new issue unrelated (and not triggered by) the current issue, create a new issue. 
