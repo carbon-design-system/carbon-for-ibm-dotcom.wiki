@@ -1,6 +1,6 @@
 ### 1. Review preview links of Storybook(s)
 
-- [ ] Review PR's changes against [Definition of done](https://github.com/carbon-design-system/carbon-for-ibm-dotcom/wiki/Definition-of-done-(Visual-QA-checklist))
+- [ ] Review PR's changes against [Definition of done](https://github.com/carbon-design-system/carbon-for-ibm-dotcom/wiki/Definition-of-done-(Visual-QA-checklist)) in Storybook preview links
 
 Keep in mind there might be multiple storybooks to review. In general, 
 - a style package change affects both **Web components** and **React** storybooks.
