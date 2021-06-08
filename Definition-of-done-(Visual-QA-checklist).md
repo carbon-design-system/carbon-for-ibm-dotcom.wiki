@@ -14,6 +14,7 @@ Component visual QA should be done to cover the following aspects:
 - [ ] Hover
 - [ ] Active
 - [ ] Focus 
+- [ ] Keyboard navigation
 - [ ] Other non-universal states such as `selected` in Table of content
 
 ### 3. Content edge cases
