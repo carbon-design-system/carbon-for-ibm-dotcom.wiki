@@ -4,7 +4,8 @@
 - [ ] 2. Review Percy results
 - [ ] 3. Comment on PR to request for changes 
 - [ ] 4. Repeat above until no changes are needed
-- [ ] 5. Approve PR and remove `Needs design review` label. 
+- [ ] 5. Approve PR & approve Percy checks
+- [ ] 6. Remove `Needs design review` label. 
  
 
 ### 1. Review Storybook preview links
