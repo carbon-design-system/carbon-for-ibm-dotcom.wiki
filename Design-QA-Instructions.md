@@ -11,9 +11,9 @@
 
 ### 1. Review Storybook preview links
 
-[Definition of done](https://github.com/carbon-design-system/carbon-for-ibm-dotcom/wiki/Definition-of-done-(Visual-QA-checklist)) is what both designers and developers should reference when creating the PR reviewing. Sharing the same standard will reduce the amount of time spent on QA. If you notice any gaps in the current DOD, please reach out!
+[Definition of done](https://github.com/carbon-design-system/carbon-for-ibm-dotcom/wiki/Definition-of-done-(Visual-QA-checklist)) (DOD) is what both designers and developers should reference when creating and reviewing the PR. Sharing the same standard will reduce time spent on QA. If you notice any gaps in the current DOD, please reach out!
 
-DDS storybook's preview links are automatically generated once the PR is submitted. Look for the preview links in `ibmdotcom-bot` comments:
+DDS storybook's preview links are automatically generated once the PR is submitted. This usually takes 10-20min to build. Look for the preview links in `ibmdotcom-bot` comments: 
 
 ![Storybook preview](https://user-images.githubusercontent.com/15144993/121255642-a339bc00-c879-11eb-998c-7a677f9da3ea.png)
 
