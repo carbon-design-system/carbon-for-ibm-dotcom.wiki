@@ -26,10 +26,15 @@ Keep in mind there might be multiple storybooks to review. In general,
 
 ### 2. Review Percy results
 
-Review Percy snapshots: there should be no unexpected diffs. 
+Percy checks fail whenever the PR contains a visual change compared to the current production build. This prompts the designer to look into the Percy results to see if this visual change is intentional, or not. This check helps us to catch unintended visual regression that sometimes happen due to our complex tree of dependencies. 
+
+To open Percy results: 
 
 ![GitHub checks](https://user-images.githubusercontent.com/15144993/121245819-76cc7280-c86e-11eb-9e8a-718ee8690dde.png)
 
+After clicking "Details", you should see the Percy results page, which looks like below. Any visual differences from Production will be highlighted red. 
+
+![Percy results](https://user-images.githubusercontent.com/15144993/121259069-a767d880-c87d-11eb-9f3e-5e692885815c.png)
 
 
 ### 3. Comment to request changes
