@@ -15,7 +15,7 @@
 
 DDS storybook's preview links are automatically generated once the PR is submitted. Look for the preview links in `ibmdotcom-bot` comments:
 
-
+![Storybook preview](https://user-images.githubusercontent.com/15144993/121255642-a339bc00-c879-11eb-998c-7a677f9da3ea.png)
 
 Keep in mind there might be multiple storybooks to review. In general, 
 - a `style package` change affects both **Web components** and **React** storybooks, so both should be reviewed.
