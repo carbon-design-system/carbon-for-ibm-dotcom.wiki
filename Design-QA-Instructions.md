@@ -18,7 +18,7 @@ DDS storybook's preview links are automatically generated once the PR is submitt
 
 
 Keep in mind there might be multiple storybooks to review. In general, 
-- a `style package` change affects both **Web components** and **React** storybooks.
+- a `style package` change affects both **Web components** and **React** storybooks, so both should be reviewed.
 - a new component build in Web components should be reviewed in **React wrapper** storybook, and not React storybook.
 - an experimental component change will require the `Feature flag` label to generate the **Experimental** components storybook preview link.
 - a RTL (Right to Left language) change will require `RTL` label to generate the **RTL** components storybook preview link
