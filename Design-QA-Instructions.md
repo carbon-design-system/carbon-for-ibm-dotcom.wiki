@@ -27,7 +27,7 @@ Keep in mind there might be multiple storybooks to review. In general,
 
 Percy checks fail whenever the PR contains a visual change compared to the current production build. This prompts the designer to look into the Percy results to see if this visual change is intentional, or not. This check helps us to catch unintended visual regression that sometimes happen due to our complex tree of dependencies. 
 
-To open Percy results: 
+To review Percy results: 
 
 ![GitHub checks](https://user-images.githubusercontent.com/15144993/121277372-777cfd00-c89e-11eb-8bd1-1593ae5e6fc6.png)
 
@@ -46,3 +46,6 @@ Tips for leaving comments:
 - **Be clear and specific**. It helps to have screenshots side by side showing a comparisons of "Current" and "Expected". 
 
 
+### 4. To approve GitHub PR, see below. To approve Percy results, see above: point 2. 
+
+![Review GH PR](https://user-images.githubusercontent.com/15144993/121389034-fbc09600-c919-11eb-8cf1-f8d54cfd912e.png)
