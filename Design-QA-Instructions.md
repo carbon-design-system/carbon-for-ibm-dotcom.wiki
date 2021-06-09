@@ -46,6 +46,12 @@ Tips for leaving comments:
 - **Be clear and specific**. It helps to have screenshots side by side showing a comparisons of "Current" and "Expected". 
 
 
-### 4. To approve GitHub PR, see below. To approve Percy results, see above: point 2. 
+### 4. Submit review on GitHub
+
+To Approve the PR and get a nice green checkmark: 
+
+- Go to "Files changed", then click on "Review changes". If you are requested to review, you would see the notification above with "Add your review" button.
+- Enter an optional nice note, then select "Approve". 
+- To approve Percy results, see above: point 2. 
 
 ![Review GH PR](https://user-images.githubusercontent.com/15144993/121389034-fbc09600-c919-11eb-8cf1-f8d54cfd912e.png)
