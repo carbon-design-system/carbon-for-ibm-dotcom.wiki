@@ -58,6 +58,6 @@ To Approve the PR and get a nice green checkmark ✅ :
 
 ### 5. Remove `Needs design review` label
 
-The label `Needs design review` blocks merge. After both storybooks preview and Percy results are reviewed and approved, remove the label is the final step. 
+The label `Needs design review` blocks merge. After both storybooks preview and Percy results are reviewed and approved, remove the label is the final step. The PR owners are responsible to add `Ready to merge` label that prompts our bots to merge PRs down. 
 
 ![Remove label](https://user-images.githubusercontent.com/15144993/121430418-11e44b80-c946-11eb-85e4-487b24d852fa.png)
