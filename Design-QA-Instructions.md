@@ -38,5 +38,11 @@ After clicking "Details", you should see the Percy results page, which looks lik
 
 ### 3. Comment to request changes
 
-Points to keep in mind: 
-- Be conscientious to the PR's specific goal. If you notice a new issue unrelated (and not triggered by) the current issue, create a new issue. 
+Tips for leaving comments: 
+
+- **Be conscientious to the PR's specific goal**, usually targeted at fixing one specific issue. If you notice problems unrelated (and not triggered by) the target issue, create a new issue instead of mentioning in comments. 
+- **Organize comments into logical sections**. Usually design QA reveals lots of comments; when comments are organized, we make an effort to create alignment, and make the detailed comments easier to digest. Some good sections are: `by breakpoints`, `by functionality vs style`, or `by severity`. 
+- **Index the comments with numbers**. When the PR owner has a question or response regarding one of the comments, s/he can reference the number.
+- **Be clear and specific**. It helps to have screenshots side by side showing a comparisons of "Current" and "Expected". 
+
+
