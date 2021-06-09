@@ -48,7 +48,7 @@ Tips for leaving comments:
 
 ### 4. Submit review on GitHub
 
-To Approve the PR and get a nice green checkmark: 
+To Approve the PR and get a nice green checkmark ✅ :
 
 - Go to "Files changed", then click on "Review changes". If you are requested to review, you would see the notification above with "Add your review" button.
 - Enter an optional nice note, then select "Approve". 
