@@ -33,7 +33,7 @@ To open Percy results:
 
 After clicking "Details", you should see the Percy results page, which looks like below. Any visual differences from Production will be highlighted red. 
 
-![Percy results](https://user-images.githubusercontent.com/15144993/121259069-a767d880-c87d-11eb-9f3e-5e692885815c.png)
+![Percy results](https://user-images.githubusercontent.com/15144993/121277825-68e31580-c89f-11eb-8e80-11595feb8066.png)
 
 
 ### 3. Comment to request changes
