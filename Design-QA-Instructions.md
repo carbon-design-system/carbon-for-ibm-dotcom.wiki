@@ -14,7 +14,7 @@
 
 DDS storybook's preview links are automatically generated once the PR is submitted. This usually takes 10-20min to build. Look for the preview links in `ibmdotcom-bot` comments: 
 
-![Storybook preview](https://user-images.githubusercontent.com/15144993/121255642-a339bc00-c879-11eb-998c-7a677f9da3ea.png)
+![Storybook preview](https://user-images.githubusercontent.com/15144993/121277374-777cfd00-c89e-11eb-82e2-d3f82d9eba53.png)
 
 Keep in mind there might be multiple storybooks to review. In general, 
 - a `style package` change affects both **Web components** and **React** storybooks, so both should be reviewed.
@@ -29,7 +29,7 @@ Percy checks fail whenever the PR contains a visual change compared to the curre
 
 To open Percy results: 
 
-![GitHub checks](https://user-images.githubusercontent.com/15144993/121245819-76cc7280-c86e-11eb-9e8a-718ee8690dde.png)
+![GitHub checks](https://user-images.githubusercontent.com/15144993/121277372-777cfd00-c89e-11eb-8bd1-1593ae5e6fc6.png)
 
 After clicking "Details", you should see the Percy results page, which looks like below. Any visual differences from Production will be highlighted red. 
 
