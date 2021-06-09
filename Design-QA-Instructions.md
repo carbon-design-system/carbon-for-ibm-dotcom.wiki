@@ -1,4 +1,4 @@
-## Summary 
+#### Summary 
 
 - [ ] 1. Review PR's changes against [Definition of done](https://github.com/carbon-design-system/carbon-for-ibm-dotcom/wiki/Definition-of-done-(Visual-QA-checklist)) in Storybook preview links
 - [ ] 2. Review Percy results, see how below
