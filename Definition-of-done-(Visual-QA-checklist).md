@@ -13,25 +13,25 @@ Component visual QA should be done to cover the following aspects:
 - [ ] Default
 - [ ] Hover
 - [ ] Active
-- [ ] Focus 
+- [ ] Focus
 - [ ] Keyboard navigation
 - [ ] Other non-universal states such as `selected` in Table of content
 
 ### 3. Content edge cases
 - [ ] Minimal content
 - [ ] Maximum content
-- [ ] Line wrap
+- [ ] Text line wrap
 - [ ] With & without optional content
 
-### 4. Storybook
-- [ ] On grid
-- [ ] Names of component and variation demoed is spelled correctly
-- [ ] Knobs are as expected and functional
-- [ ] Default example demos usage intent 
-
-### 5. Themeing 
+### 4. Themeing 
 - [ ] White theme
 - [ ] Gray 10 theme
 - [ ] Gray 90 theme
 - [ ] Gray 100 theme
+
+### 5. Storybook
+- [ ] On grid
+- [ ] Names of component and variation demoed is spelled correctly
+- [ ] Knobs are as expected and functional
+- [ ] Default example demos usage intent 
 
