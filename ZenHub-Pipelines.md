@@ -1,7 +1,7 @@
 | Pipeline name | Purpose and intent | 
 | --- | --- |
 | New issues | |
-| To be triaged | Need more info, waiting on severity / priority | 
+| To be triaged | We've seen it. Need more info, waiting on severity / priority | 
 | Icebox | |
 | Prioritized Epics | |
 | Pending scheduling | Waiting on schedule | 
