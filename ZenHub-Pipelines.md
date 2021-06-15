@@ -1,4 +1,4 @@
-| Pipeline name | Purpose and intent | Who typically populates the pipeline | 
+| Pipeline name | Purpose and intent | Who populates the pipeline | 
 | --- | --- | --- | 
 | New issues | | Anyone internal or external |
 | To be triaged | We've seen it. Need more info, waiting on severity / priority | DDS Fireline, often during Adopter issue triage meeting | 
