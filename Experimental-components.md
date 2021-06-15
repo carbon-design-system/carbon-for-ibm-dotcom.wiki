@@ -4,9 +4,11 @@ Experimental components are kept behind a feature flag. The experimental compone
 - Functional specs
 - Prod QA & Accessibility testing
 
-The experimental components follow the core release schedule, and are available to all adopters who can afford the potential risks. Experimental components are not subject to the same level of stability as production components. This means it might receive a name change, functional change, design change, or deprecation, at each release. 
+The experimental components follow the core release schedule, and are available to all adopters who can afford the potential risks. Experimental components are not subject to the same level of stability as production components. This means breaking changes such as name change, functional change, design change, or deprecation, may happen at each minor & major release. 
 
 ## Life cycle
+
+Experimental component should be short lived. Nothing is intended to be behind the feature flag forever. Below is the process for keeping the experimental components moving / evolving: 
 
 1. Enter experimental (based on reuse)
 2. Once a year, set reminder to look at it again
