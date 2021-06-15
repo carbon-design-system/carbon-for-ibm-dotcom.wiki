@@ -11,10 +11,10 @@ The experimental components follow the core release schedule, and are available 
 Experimental component should be short lived. Nothing is intended to be behind the feature flag forever. Below is the process for keeping the experimental components moving / evolving: 
 
 1. Enter experimental (based on reuse)
-2. Once a year, set reminder to look at it again
+2. Once a year, set reminder to look at it again (Last evaluation: May 25, 2021)
 3. Triage based on criteria --> if good, promote to core; if not good, deprecate
 
-### 1. Enter experimental 
+## Reasons to enter experimental 
 
 This is decided based on the amount of reuse we anticipate. A proposed component may be put behind a feature flag if: 
 
@@ -22,8 +22,3 @@ This is decided based on the amount of reuse we anticipate. A proposed component
 - Component requires testing to evaluate effectiveness 
 - Bespoke to only a few experiences, not common in IBM.com 
 
-### 2. Annual re-evaluation
-
-Last evolution: May 25, 2021
-
-We use the same evaluation criteria as step 1. If anything about the component has proven that it is 
