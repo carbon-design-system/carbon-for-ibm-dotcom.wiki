@@ -1,4 +1,4 @@
-# Overview 
+## Overview 
 Experimental components are kept behind a feature flag. The experimental components are intended for testing use only, not production. Experimental components follow an accelerated process, by passing these standard steps: 
 
 - Functional specs
@@ -6,7 +6,7 @@ Experimental components are kept behind a feature flag. The experimental compone
 
 The experimental components follow the core release schedule, and are available to all adopters who can afford the potential risks. 
 
-# Life cycle
+## Life cycle
 
 1. Enter experimental (based on reuse)
 2. Once a year, set reminder to look at it again
