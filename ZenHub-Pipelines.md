@@ -9,5 +9,5 @@
 | To do this sprint | Work in flight this sprint | DDS leads |
 | Doing | | DDS team members |
 | Review | | DDS team members |
-| Done | ready for regression testing | DDS team members |
+| Done | Ready for regression testing | DDS team members |
 | Closed | | Project manager |
