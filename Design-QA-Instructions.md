@@ -1,10 +1,16 @@
-#### Summary 
+#### Summary of steps
 
 - [ ] 1. Review PR's changes against [Definition of done](https://github.com/carbon-design-system/carbon-for-ibm-dotcom/wiki/Definition-of-done-(Visual-QA-checklist)) in Storybook preview links
 - [ ] 2. Review Percy results, see how below
 - [ ] 3. Comment on PR with any requests for changes. Repeat above until no changes are needed
 - [ ] 4. Approve both PR & Percy checks
 - [ ] 5. Remove `Needs design review` label
+
+#### Pre-requisite: Carbon DevTools browser plugin
+
+Carbon Dev Tools (Chrome): ibm.biz/carbon-devtools-chrome
+Carbon Dev Tools (Firefox): ibm.biz/carbon-devtools-firefox
+
  
 ## Detailed instructions
 
@@ -61,3 +67,4 @@ To Approve the PR and get a nice green checkmark ✅ :
 The label `Needs design review` blocks merge. After both storybooks preview and Percy results are reviewed and approved, remove the label is the final step. The PR owners are responsible to add `Ready to merge` label that prompts our bots to merge PRs down. 
 
 ![Remove label](https://user-images.githubusercontent.com/15144993/121430925-bf575f00-c946-11eb-8e42-dfa8dcc10542.png)
+
