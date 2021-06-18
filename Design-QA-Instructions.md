@@ -8,7 +8,7 @@
 
 #### Pre-requisite: Carbon DevTools browser plugin
 
-[Carbon Dev Tools (Chrome)](https://chrome.google.com/webstore/detail/carbon-devtools/oejjaglcafcolafkjecfkoojgnpfpgca)
+[Carbon Dev Tools (Chrome)](https://chrome.google.com/webstore/detail/carbon-devtools/oejjaglcafcolafkjecfkoojgnpfpgca) 
 [Carbon Dev Tools (Firefox)](https://addons.mozilla.org/en-US/firefox/addon/carbon-devtools/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search)
 
  
