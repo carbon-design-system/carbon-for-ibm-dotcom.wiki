@@ -35,3 +35,7 @@ Component visual QA should be done to cover the following aspects:
 - [ ] Knobs are as expected and functional
 - [ ] Default example demos usage intent 
 
+### 6. Code 
+- [ ] Color: No hardcoded color value unless explicitly requested by design
+- [ ] Typography: No hardcoded type styles unless explicitly requested by design
+- [ ] Pass all checks 
