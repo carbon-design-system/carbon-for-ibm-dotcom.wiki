@@ -52,17 +52,14 @@ Variants (sub stories) should be **ordered by complexity**, with the simplest st
 
 ## 3. Rendering in viewport
 
-UI components should be rendered **16px from top and 16px from left of viewport top left** corner. 
+All components should be rendered **16px from top and 16px from left of viewport top left** corner. 
 
 ![viewport-ui-component.png](https://images.zenhubusercontent.com/5be09c3a6102900c6d16d991/1f8b0245-c923-4d51-82ed-39864a05849b)
 
-Layout components should be rendered **on the IBM 2x grid**, correctly to design intent. 
-
-![viewport-layout-component.png](https://images.zenhubusercontent.com/5be09c3a6102900c6d16d991/b57d9020-c8dc-4f08-bebc-5b3cf56a0d79)
 
 ## 4. Realistic content
 
-- Always use realistic content in the stories demoing the component. Avoid "lorem ipusm" or "link text" that should never appear on IBM.com production website.  
+- Always use realistic content, or usage guidance for placeholder text in demos. Avoid "lorem ipusm" or "link text" when possible. 
 - When repeated components are demoed, eg. in Card group, content in each component should not repeat.
 - Use good, polished placeholder images that aligns to [IBM Design Language photography](https://www.ibm.com/design/language/photography/overview) or [illustration](https://www.ibm.com/design/language/illustration/overview/) standard.
 
