@@ -54,8 +54,7 @@ Variants (sub stories) should be **ordered by complexity**, with the simplest st
 
 All components should be rendered **16px from top and align to first column of Carbon grid. 
 
-![viewport-ui-component.png](https://images.zenhubusercontent.com/5be09c3a6102900c6d16d991/1f8b0245-c923-4d51-82ed-39864a05849b)
-
+![max-1584px-16 column.png](https://images.zenhubusercontent.com/5be09c3a6102900c6d16d991/20b42ac9-e811-45be-a766-ebef38fc9965)
 
 ## 4. Realistic content
 
