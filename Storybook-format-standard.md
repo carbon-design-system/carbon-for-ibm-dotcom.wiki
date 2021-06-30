@@ -52,7 +52,7 @@ Variants (sub stories) should be **ordered by complexity**, with the simplest st
 
 ## 3. Rendering in viewport
 
-All components should be rendered **16px from top and 16px from left of viewport top left** corner. 
+All components should be rendered **16px from top and align to first column of Carbon grid. 
 
 ![viewport-ui-component.png](https://images.zenhubusercontent.com/5be09c3a6102900c6d16d991/1f8b0245-c923-4d51-82ed-39864a05849b)
 
