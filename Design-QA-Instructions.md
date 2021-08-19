@@ -45,7 +45,7 @@ After clicking "Details", you should see the Percy results page, which looks lik
 ### 3. Comment to request changes
 
 Leave a comment or use `Request changes` comment to provide feedback. 
-After leaving comments, remove `👀 eyes needed` and add the `⚒️ fix needed` label.
+After leaving comments, remove 👀 **eyes needed** and add the ⚒️ **fix needed** label.
 
 Tips for leaving comments: 
 
