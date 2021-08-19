@@ -44,6 +44,9 @@ After clicking "Details", you should see the Percy results page, which looks lik
 
 ### 3. Comment to request changes
 
+Leave a comment or use `Request changes` comment to provide feedback. 
+After leaving comments, remove `👀 eyes needed` and add the `⚒️ fix needed` label.
+
 Tips for leaving comments: 
 
 - **Be conscientious to the PR's specific goal**, usually targeted at fixing one specific issue. If you notice problems unrelated (and not triggered by) the target issue, create a new issue instead of mentioning in comments. 
