@@ -38,4 +38,5 @@ Component visual QA should be done to cover the following aspects:
 ### 6. Code 
 - [ ] Color: No hardcoded color value unless explicitly requested by design
 - [ ] Typography: No hardcoded type styles unless explicitly requested by design
-- [ ] Pass all checks 
+- [ ] Pass all checks (except Percy when style changes are expected) 
+- [ ] If PR addresses styling change, run a Percy test locally to catch obvious regressions.
