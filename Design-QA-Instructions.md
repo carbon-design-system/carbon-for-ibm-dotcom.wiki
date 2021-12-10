@@ -6,10 +6,10 @@
 - [ ] 4. Approve both PR & Percy checks
 - [ ] 5. Remove `Needs design review` label
 
-#### Pre-requisite: Carbon DevTools browser plugin
+#### Pre-requisite: Carbon Devtools browser plugin
 
-- [Carbon Dev Tools (Chrome)](https://chrome.google.com/webstore/detail/carbon-devtools/oejjaglcafcolafkjecfkoojgnpfpgca) 
-- [Carbon Dev Tools (Firefox)](https://addons.mozilla.org/en-US/firefox/addon/carbon-devtools/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search)
+- [Carbon Devtools (Chrome)](https://ibm.biz/carbon-devtools-chrome) 
+- [Carbon Devtools (Firefox)](https://ibm.biz/carbon-devtools-firefox)
 
  
 ## Detailed instructions
