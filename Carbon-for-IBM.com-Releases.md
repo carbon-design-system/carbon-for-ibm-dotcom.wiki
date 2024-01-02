@@ -3,11 +3,6 @@ The Carbon for IBM.com library follows a bi-monthly release schedule. A `minor` 
 For Carbon for IBM.com v1, which is now in its maintenance phase, `patch` versions will be released as needed.
 
 ## Schedule
-
-
-
-## Previous releases
-
 | Code freeze | Release date | Version | Status |
 | :---------- | :----------- | :------ | :----- |
 | Jan 5, 2024 | Jan 12, 2024 | 2.1.0 | Unreleased |
