@@ -3,7 +3,7 @@ The Carbon for IBM.com library follows a bi-weekly release schedule. A `minor` r
 For Carbon for IBM.com v1, which is now in its maintenance phase, `patch` versions will be released as needed.
 
 > [!NOTE]  
-> Releases on Fridays are generally avoided, so the full release takes place on the following Tuesday.
+> Releases on Fridays are generally avoided, so the full release takes place on the following Monday.
 
 ## Schedule
 | Code freeze | Release date | Version | Status |
