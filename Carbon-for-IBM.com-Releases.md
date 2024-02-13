@@ -10,7 +10,7 @@ For Carbon for IBM.com v1, which is now in its maintenance phase, `patch` versio
 | :---------- | :----------- | :------ | :----- |
 | Jan 5, 2024 | Jan 15, 2024 | 2.1.0 | Released |
 | Jan 19, 2024 | Jan 29, 2024 | 2.2.0 | Released |
-| Feb 2, 2024 | Feb 12, 2024 | 2.3.0 | Unreleased |
+| Feb 2, 2024 | Feb 12, 2024 | 2.3.0 | Released |
 | Feb 16, 2024 | Feb 26, 2024 | 2.4.0 | Unreleased |
 | Mar 1, 2024 | Mar 11, 2024 | 2.5.0 | Unreleased |
 | Mar 15, 2024 | Mar 25, 2024 | 2.6.0 | Unreleased |
